@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Sri Venkateswara Temple (Tirumala)",
+    "city": "Tirupati",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "description": "Famous hill temple dedicated to Lord Venkateswara."
+  },
+  {
+    "name": "Golden Temple (Harmandir Sahib)",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "country": "India",
+    "description": "Important Sikh shrine known for its golden sanctum."
+  },
+  {
+    "name": "Taj Mahal",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "description": "Mausoleum built by Mughal emperor Shah Jahan."
+  },
+  {
+    "name": "Meenakshi Amman Temple",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "description": "Historic temple famous for its colourful gopurams."
+  },
+  {
+    "name": "Brihadeeswarar Temple",
+    "city": "Thanjavur",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "description": "Chola-era temple and UNESCO World Heritage site."
+  },
+  {
+    "name": "Shore Temple",
+    "city": "Mahabalipuram",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "description": "Pallava-era temple beside the Bay of Bengal."
+  },
+  {
+    "name": "Charminar",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "description": "Four-minaret monument in the old city."
+  },
+  {
+    "name": "India Gate",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "country": "India",
+    "description": "War memorial arch in the capital."
+  },
+  {
+    "name": "Qutub Minar",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "country": "India",
+    "description": "Historic minaret and UNESCO World Heritage site."
+  },
+  {
+    "name": "Hawa Mahal",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "description": "Palace known for its honeycomb facade."
+  },
+  {
+    "name": "Mysore Palace",
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "country": "India",
+    "description": "Royal palace known for Indo-Saracenic architecture."
+  },
+  {
+    "name": "Gateway of India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "description": "Harbourfront monument in Mumbai."
+  },
+  {
+    "name": "Victoria Memorial",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "country": "India",
+    "description": "Large marble museum and memorial."
+  },
+  {
+    "name": "Konark Sun Temple",
+    "city": "Konark",
+    "state": "Odisha",
+    "country": "India",
+    "description": "13th-century temple designed as a stone chariot."
+  },
+  {
+    "name": "Statue of Unity",
+    "city": "Kevadia",
+    "state": "Gujarat",
+    "country": "India",
+    "description": "Monumental statue of Sardar Vallabhbhai Patel."
+  },
+  {
+    "name": "Ajanta Caves",
+    "city": "Aurangabad region",
+    "state": "Maharashtra",
+    "country": "India",
+    "description": "Ancient Buddhist rock-cut caves."
+  },
+  {
+    "name": "Ellora Caves",
+    "city": "Aurangabad region",
+    "state": "Maharashtra",
+    "country": "India",
+    "description": "Rock-cut cave complex with Buddhist, Hindu and Jain monuments."
+  },
+  {
+    "name": "Ramanathaswamy Temple",
+    "city": "Rameswaram",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "description": "Major Hindu temple known for its long corridors."
+  },
+  {
+    "name": "Eiffel Tower",
+    "city": "Paris",
+    "state": "Île-de-France",
+    "country": "France",
+    "description": "Iron tower and landmark of Paris."
+  },
+  {
+    "name": "Colosseum",
+    "city": "Rome",
+    "state": "Lazio",
+    "country": "Italy",
+    "description": "Ancient Roman amphitheatre."
+  },
+  {
+    "name": "Leaning Tower of Pisa",
+    "city": "Pisa",
+    "state": "Tuscany",
+    "country": "Italy",
+    "description": "Famous tilted bell tower."
+  },
+  {
+    "name": "Statue of Liberty",
+    "city": "New York City",
+    "state": "New York",
+    "country": "United States",
+    "description": "Monument on Liberty Island."
+  },
+  {
+    "name": "Big Ben / Elizabeth Tower",
+    "city": "London",
+    "state": "England",
+    "country": "United Kingdom",
+    "description": "Clock tower at the Palace of Westminster."
+  },
+  {
+    "name": "Tower Bridge",
+    "city": "London",
+    "state": "England",
+    "country": "United Kingdom",
+    "description": "Historic bascule bridge over the River Thames."
+  },
+  {
+    "name": "Great Wall of China",
+    "city": "Beijing region",
+    "state": "China",
+    "country": "China",
+    "description": "Historic defensive wall system."
+  },
+  {
+    "name": "Petra",
+    "city": "Wadi Musa",
+    "state": "Ma'an",
+    "country": "Jordan",
+    "description": "Ancient archaeological city carved into rock."
+  },
+  {
+    "name": "Machu Picchu",
+    "city": "Cusco Region",
+    "state": "Cusco",
+    "country": "Peru",
+    "description": "Inca citadel in the Andes."
+  },
+  {
+    "name": "Christ the Redeemer",
+    "city": "Rio de Janeiro",
+    "state": "Rio de Janeiro",
+    "country": "Brazil",
+    "description": "Large statue overlooking Rio."
+  },
+  {
+    "name": "Sydney Opera House",
+    "city": "Sydney",
+    "state": "New South Wales",
+    "country": "Australia",
+    "description": "Performing arts centre with sail-like roofs."
+  },
+  {
+    "name": "Burj Khalifa",
+    "city": "Dubai",
+    "state": "Dubai",
+    "country": "United Arab Emirates",
+    "description": "Very tall skyscraper in downtown Dubai."
+  },
+  {
+    "name": "Pyramids of Giza",
+    "city": "Giza",
+    "state": "Giza Governorate",
+    "country": "Egypt",
+    "description": "Ancient pyramid complex near Cairo."
+  },
+  {
+    "name": "Angkor Wat",
+    "city": "Siem Reap",
+    "state": "Siem Reap",
+    "country": "Cambodia",
+    "description": "Large temple complex and national symbol."
+  }
+]
